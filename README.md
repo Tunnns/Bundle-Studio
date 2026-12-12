@@ -14,17 +14,12 @@ Giữ các thư mục `_internal`, `Engine`, `WebUI` và `LICENSES` cạnh EXE. 
 
 ## Định dạng
 
-| Game | Nguồn | Lưu ý |
+| Game | Source | Lưu ý |
 | --- | --- | --- |
 | TFT Live | Paks, `.pak`/`.utoc` | Xuất `.blend` cho Gwen Chibi Hồng Pha Lê và Yasuo Chibi bản gốc; cần Blender 5.0 trở lên. |
 | VALORANT Live | `.pak` | Dùng Key VALORANT riêng. IoStore v5 (`.utoc`/`.ucas`) chưa được hỗ trợ. |
 | Liên Minh Huyền Thoại | `.wad.client` | Xuất tên tệp theo hash; luồng WAD này không cần Key AES. |
 | Unity | AssetBundle và tệp asset Unity tương thích | Nhập Key Unity China nếu gói yêu cầu. |
 
-## Key và dữ liệu cá nhân
-
-Mỗi game có Key riêng. Bundle Studio mã hóa Key bằng Windows DPAPI trong hồ sơ người dùng. Khi chọn thư mục xuất và lưu Key, app tạo tệp ẩn `.bundle-studio-keys.txt` trong thư mục đó; nội dung Key trong tệp cũng được mã hóa bằng DPAPI. Tệp này chỉ đọc lại được bằng cùng tài khoản Windows. ZIP phát hành không chứa Key, asset đã trích xuất hoặc dữ liệu game.
-
-## Ghi công
-
-Giao diện dùng [Sakuga VFX](https://github.com/finktheartist/sakuga-vfx) theo giấy phép MIT trong `LICENSES`. Logo và bố cục About dùng cùng bộ nhận diện với Mtuns Tool MC. Kênh của tác giả: [Thợ Kaitou](https://www.youtube.com/@kaitouaonhayy).
+## About
+Author: [Thợ Kaitou](https://www.youtube.com/@kaitouaonhayy).
