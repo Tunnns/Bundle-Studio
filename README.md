@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36255983/README.md)
 # Bundle Studio
 
 Công cụ Windows để trích xuất asset từ TFT Live, VALORANT Live, Liên Minh Huyền Thoại và một số gói Unity. Giao diện dùng logo của Mtuns Tool MC và các điều khiển Sakuga VFX.
